@@ -1,0 +1,31 @@
+FROM python:3.9-slim
+
+LABEL maintainer="Amanuel (Mourinho)"
+LABEL description="Phase 0 Hacking Tools Collection"
+
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    curl \
+    netcat-openbsd \
+    nmap \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir \
+    requests \
+    beautifulsoup4 \
+    pyjwt
+
+WORKDIR /app
+
+COPY api/ api/
+COPY linux_projects/ linux_projects/
+COPY networking/ networking/
+COPY python-tools/ python-tools/
+COPY sql/ sql/
+
+COPY README.md .
+
+RUN chmod +x linux_projects/*.sh
+
+CMD ["python3", "-c", "print('Hacking Tools Container Ready!\\n\\nAvailable Tools:\\n\\nLinux Scripts:\\n  - Auto_recon.sh\\n  - Backup.sh\\n  - Disk_usage.sh\\n  - Firewall.sh\\n  - Log_praser.sh\\n  - System_Montior.sh\\n\\nPython Tools:\\n  - log_analyzer.py\\n  - port_scanner.py\\n  - subdomain_bruteforcer.py\\n  - web_crawler.py\\n\\nNetworking:\\n  - tcp_handshake_simulation.py\\n\\nAPI:\\n  - jwt_demo.py\\n\\nUsage:\\n  docker run --rm hacking-tools python3 python-tools/port_scanner.py -t scanme.nmap.org -p 80,443')"]

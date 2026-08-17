@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "========================================="
-echo "   🛡️ FIREWALL CONFIG BACKUP & RESTORE  "
+echo "    FIREALL CONFIG BACKUP & RESTORE  "
 echo "========================================="
 
 BACKUP_FILE="/mnt/c/Users/zewde/OneDrive/Desktop/full_projects/linux_projects/ufw_rules.backup"

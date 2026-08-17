@@ -1,0 +1,17 @@
+www
+mail
+ftp
+admin
+test
+dev
+api
+blog
+shop
+support
+vpn
+remote
+portal
+dashboard
+backend
+staging
+demo
