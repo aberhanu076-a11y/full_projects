@@ -1,6 +1,6 @@
 #  Hacking Tools — Phase 0 Portfolio
 
-**Author:** Amanuel (Mourinho)  
+**Author:** Amanuel 
 **Date:** August 2026  
 **Purpose:** Collection of cybersecurity tools built during Phase 0 foundation training.
 
